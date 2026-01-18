@@ -1,0 +1,17 @@
+{
+  "@@locale": "ur",
+
+  "appTitle": "گیاؤن ویڈیو",
+
+  "navHome": "ہوم",
+  "navSearch": "تلاش",
+  "navHistory": "ہسٹری",
+
+  "searchHint": "تلاش کریں",
+
+  "homeFeaturedTitle": "نمایاں ویڈیو",
+  "homeRecommended": "سفارش کردہ",
+  "homeTrending": "مقبول",
+
+  "play": "چلائیں"
+}

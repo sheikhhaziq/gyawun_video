@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Gyawun Video",
+
+  "navHome": "Home",
+  "navSearch": "Search",
+  "navHistory": "History",
+
+  "searchHint": "Search",
+
+  "homeFeaturedTitle": "Featured Video",
+  "homeRecommended": "Recommended",
+  "homeTrending": "Trending",
+
+  "play": "Play"
+}
